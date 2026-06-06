@@ -1,0 +1,9 @@
+=== Student Result Report ===
+
+Uttam | Marks: 71 | Grade: B
+Raj | Marks: 60 | Grade: B
+Mack | Marks: 82 | Grade: A
+Roy | Marks: 69 | Grade: B
+
+Topper: Mack with 82 marks
+Class Average: 70.50 marks

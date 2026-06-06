@@ -1,0 +1,18 @@
+{
+    "Uttam": {
+        "marks": 71,
+        "grade": "B"
+    },
+    "Raj": {
+        "marks": 60,
+        "grade": "B"
+    },
+    "Mack": {
+        "marks": 82,
+        "grade": "A"
+    },
+    "Roy": {
+        "marks": 69,
+        "grade": "B"
+    }
+}
